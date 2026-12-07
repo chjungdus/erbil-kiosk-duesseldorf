@@ -3,29 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Erbil Kiosk – dein Büdchen in Düsseldorf-Bilk</title>
-  <meta name="description" content="Erbil Kiosk an der Suitbertusstraße 2 in Düsseldorf-Bilk: kalte Getränke, Snacks, Süßes und Alltägliches. Jeden Tag geöffnet, bis 22 Uhr, Fr und Sa bis 23 Uhr.">
-  <meta name="theme-color" content="#17140f">
+  <title>Erbil Kiosk – Kiosk, Post und DHL Paketshop in Düsseldorf-Bilk</title>
+  <meta name="description" content="Erbil Kiosk an der Suitbertusstraße 2 in Düsseldorf-Bilk: Getränke, Süßes, Snacks, Handyzubehör, Post und DHL Paketshop. Jeden Tag geöffnet, auch an Feiertagen. Fr und Sa bis 23 Uhr.">
+  <meta name="theme-color" content="#0d0d0e">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="Erbil Kiosk – Düsseldorf-Bilk">
-  <meta property="og:description" content="Kalte Getränke, Snacks und Süßes an der Suitbertusstraße 2. Jeden Tag geöffnet.">
+  <meta property="og:description" content="Kiosk mit Post und DHL Paketshop an der Suitbertusstraße 2. Jeden Tag geöffnet.">
+  <meta property="og:image" content="assets/photos/laden-ecke.jpg">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="stylesheet" href="style.css?v=41">
+  <link rel="preload" as="image" href="assets/photos/laden-ecke.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css?v=50">
+  <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ConvenienceStore",
     "name": "Erbil Kiosk",
+    "image": "assets/photos/laden-ecke.jpg",
+    "logo": "assets/logo.svg",
     "address": { "@type": "PostalAddress", "streetAddress": "Suitbertusstraße 2", "postalCode": "40223", "addressLocality": "Düsseldorf", "addressCountry": "DE" },
     "geo": { "@type": "GeoCoordinates", "latitude": 51.2066827, "longitude": 6.7650778 },
     "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "30" },
+    "paymentAccepted": "Bargeld, girocard, Visa, V PAY, Mastercard, Apple Pay, Google Pay",
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "07:30", "closes": "22:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:30", "closes": "23:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "23:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "22:00" }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","PublicHolidays"], "opens": "09:00", "closes": "22:00" }
     ]
   }
   </script>
@@ -36,31 +41,33 @@
   <header class="top">
     <div class="wrap top__in">
       <a class="brand" href="#start" aria-label="Erbil Kiosk, zur Startseite">
-        <img src="assets/mark.svg" alt="" width="36" height="36">
-        <span>Erbil Kiosk</span>
+        <img src="assets/logo.svg" alt="Erbil Kiosk" width="206" height="40">
       </a>
       <nav class="nav" aria-label="Hauptmenü">
         <a href="#sortiment">Sortiment</a>
+        <a href="#post">Post &amp; DHL</a>
         <a href="#laden">Der Laden</a>
-        <a href="#standort">Standort</a>
+        <a href="#standort">Öffnungszeiten</a>
         <a href="#fragen">Fragen</a>
       </nav>
-      <a class="btn btn--dark top__cta" href="https://maps.google.com/maps?cid=1806438506804261972" target="_blank" rel="noopener">Route</a>
+      <a class="btn btn--sun top__cta" href="https://maps.google.com/maps?cid=1806438506804261972" target="_blank" rel="noopener">Route</a>
     </div>
   </header>
 
   <main id="start">
-    <!-- Hero: Großfoto mit dem Namen darauf -->
+    <!-- Hero: echtes Foto der Ladenecke am Abend -->
     <section class="hero">
-      <!-- Platzhalterfoto von Unsplash. Vor Livegang durch echtes Foto des Ladens ersetzen (assets/photos/). -->
-      <img class="hero__bg" src="https://images.unsplash.com/photo-1735599302895-b9dc6db92c1f?auto=format&fit=crop&w=2400&h=1300&q=72" alt="Kiosk am Abend (Platzhalterfoto)" width="2400" height="1300" fetchpriority="high">
+      <picture>
+        <source srcset="assets/photos/laden-ecke.webp" type="image/webp">
+        <img class="hero__bg" src="assets/photos/laden-ecke.jpg" alt="Die beleuchtete Ladenecke des Erbil Kiosk am Abend mit Leuchtschild, DHL-Paketshop-Schild und offener Tür" width="1967" height="1320" fetchpriority="high">
+      </picture>
       <div class="hero__shade" aria-hidden="true"></div>
       <div class="wrap hero__in">
-        <p class="status status--glass" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Öffnungszeiten siehe unten</span></p>
-        <h1>Erbil Kiosk</h1>
-        <p class="hero__lead">Kalte Getränke, Snacks, Süßes und alles, was du gerade vergessen hast. Suitbertusstraße 2, Düsseldorf-Bilk.</p>
+        <p class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Öffnungszeiten siehe unten</span></p>
+        <h1 class="serif"><span>Erbil</span> Kiosk</h1>
+        <p class="hero__lead">Getränke, Süßes, Snacks, Handyzubehör und dazu Post und DHL Paketshop. Der Eckladen an der Suitbertusstraße 2 in Bilk, jeden Tag geöffnet.</p>
         <div class="hero__btns">
-          <a class="btn btn--light" href="https://maps.google.com/maps?cid=1806438506804261972" target="_blank" rel="noopener">Route planen</a>
+          <a class="btn btn--sun" href="https://maps.google.com/maps?cid=1806438506804261972" target="_blank" rel="noopener">Route planen</a>
           <a class="btn btn--ghost" href="#standort">Öffnungszeiten</a>
         </div>
       </div>
@@ -69,38 +76,79 @@
     <!-- Infoleiste -->
     <section class="strip" aria-label="Das Wichtigste auf einen Blick">
       <div class="wrap strip__in">
-        <div><span>Adresse</span><p>Suitbertusstraße 2<br>40223 Düsseldorf</p></div>
-        <div><span>Geöffnet</span><p>7 Tage die Woche<br>bis 22 Uhr, Fr und Sa bis 23 Uhr</p></div>
-        <div><span>Bei Google</span><p>4,8 von 5 Sternen<br>30 Bewertungen</p></div>
-        <div><span>Eingang</span><p>Barrierefrei<br>laut Google-Profil</p></div>
+        <div><span>Adresse</span><p>Suitbertusstraße 2<br>40223 Düsseldorf-Bilk</p></div>
+        <div><span>Kiosk</span><p>7 Tage die Woche, auch an Feiertagen<br>Fr und Sa bis 23 Uhr</p></div>
+        <div><span>Post &amp; DHL</span><p>Mo–Fr 8–20 Uhr<br>Sa 9–20 Uhr</p></div>
+        <div><span>Bezahlen</span><p>Bar oder mit Karte<br>auch Apple Pay und Google Pay</p></div>
       </div>
     </section>
 
-    <!-- Sortiment -->
+    <!-- Sortiment (abgelesen von den Ladenfotos und der Fensterbeschriftung, 07.12.2026) -->
     <section class="range" id="sortiment">
       <div class="wrap">
-        <div class="head">
-          <h2 class="h2">Sortiment</h2>
-          <!-- SORTIMENT PRÜFEN: bewusst allgemein gehalten. Mit dem Inhaber abstimmen und konkretisieren; nichts ohne Bestätigung ergänzen (kein Tabak, Alkohol, Paketdienst o. Ä.). -->
-          <p class="lead">Das Angebot wechselt. Wenn du etwas Bestimmtes suchst, frag einfach im Laden nach.</p>
+        <div class="head reveal">
+          <h2 class="h2 serif">Sortiment</h2>
+          <!-- SORTIMENT PRÜFEN: aus den Fotos abgelesen. Mit dem Inhaber kurz gegenprüfen. -->
+          <p class="lead">Vom Kaffee am Morgen bis zum Getränk am Abend. Was du in den Regalen nicht findest, frag einfach an der Kasse nach.</p>
         </div>
         <div class="cards">
-          <article class="card">
-            <img src="https://images.unsplash.com/photo-1674176508097-463b009c6004?auto=format&fit=crop&w=900&h=700&q=70" alt="Getränkedosen in Eis (Platzhalterfoto)" width="900" height="700" loading="lazy">
-            <h3>Getränke</h3><p>Kalt aus dem Kühlregal, zum Mitnehmen.</p>
+          <article class="card reveal">
+            <picture><source srcset="assets/photos/getraenke.webp" type="image/webp"><img src="assets/photos/getraenke.jpg" alt="Kühlschrank mit der Aufschrift Erbil Kiosk voller Wasser, Softdrinks und Energy-Drinks, darüber Holzkisten mit Weinflaschen" width="480" height="600" loading="lazy"></picture>
+            <div class="card__body"><h3>Getränke</h3><p>Wasser, Cola, Limo und Energy-Drinks gekühlt. Dazu Bier, Wein, Sekt und Spirituosen.</p></div>
           </article>
-          <article class="card">
-            <img src="https://images.unsplash.com/photo-1620663858647-89b695e62d45?auto=format&fit=crop&w=900&h=700&q=70" alt="Verschiedene Chipssorten (Platzhalterfoto)" width="900" height="700" loading="lazy">
-            <h3>Snacks</h3><p>Chips und Herzhaftes für zwischendurch.</p>
+          <article class="card reveal">
+            <picture><source srcset="assets/photos/suesses.webp" type="image/webp"><img src="assets/photos/suesses.jpg" alt="Regal mit Schokoriegeln, Keksen und Süßigkeiten an der Kasse" width="560" height="642" loading="lazy"></picture>
+            <div class="card__body"><h3>Süßes &amp; Snacks</h3><p>Schokoriegel, Kekse, Fruchtgummi und Chips. Eis gibt es aus der Truhe.</p></div>
           </article>
-          <article class="card">
-            <img src="https://images.unsplash.com/photo-1601493701002-3223e7e1ebaf?auto=format&fit=crop&w=900&h=700&q=70" alt="Bunte Süßigkeiten (Platzhalterfoto)" width="900" height="700" loading="lazy">
-            <h3>Süßes</h3><p>Bonbons, Schokolade und Naschkram.</p>
+          <article class="card reveal">
+            <picture><source srcset="assets/photos/zubehoer.webp" type="image/webp"><img src="assets/photos/zubehoer.jpg" alt="Wand mit Handyzubehör, Ladekabeln und Kleinkram" width="560" height="720" loading="lazy"></picture>
+            <div class="card__body"><h3>Handy &amp; Zubehör</h3><p>Ladekabel, Hüllen und anderes Zubehör, Prepaid-Karten und Kleinkram für zwischendurch.</p></div>
           </article>
-          <article class="card">
-            <img src="https://images.unsplash.com/photo-1629653403057-68f915377196?auto=format&fit=crop&w=900&h=700&q=70" alt="Kiosk am Abend (Platzhalterfoto)" width="900" height="700" loading="lazy">
-            <h3>Alltägliches</h3><p>Das, was zu Hause plötzlich fehlt.</p>
+          <article class="card reveal">
+            <picture><source srcset="assets/photos/dhl.webp" type="image/webp"><img src="assets/photos/dhl.jpg" alt="Beleuchtetes Schild DHL Paketshop an der Ladenecke" width="360" height="450" loading="lazy"></picture>
+            <div class="card__body"><h3>Post &amp; Pakete</h3><p>DHL Paketshop und Deutsche Post direkt im Laden. <a href="#post">Zu den Post-Zeiten</a></p></div>
           </article>
+        </div>
+        <div class="more reveal">
+          <h3>Außerdem im Laden</h3>
+          <ul class="chips">
+            <li>Coffee to go</li>
+            <li>Lebensmittel</li>
+            <li>Eis</li>
+            <li>Tabakwaren</li>
+            <li>E-Shisha &amp; Shisha</li>
+            <li>Prepaid-Karten</li>
+          </ul>
+          <p class="age">Alkohol und Tabakwaren gibt es nur mit Altersnachweis nach dem Jugendschutzgesetz.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Post und DHL (belegt durch DHL-Schild an der Fassade und Aushang an der Tür, 07.12.2026) -->
+    <section class="post" id="post">
+      <div class="wrap post__in">
+        <div class="post__img reveal">
+          <picture><source srcset="assets/photos/tuer-zeiten.webp" type="image/webp"><img src="assets/photos/tuer-zeiten.jpg" alt="Ladentür mit den Öffnungszeiten von Erbil Kiosk und Deutscher Post und dem Hinweis auf Kartenzahlung" width="900" height="1209" loading="lazy"></picture>
+        </div>
+        <div class="reveal">
+          <h2 class="h2 serif">Post und DHL Paketshop</h2>
+          <p class="lead">Im Erbil Kiosk sitzt eine Filiale der Deutschen Post mit DHL Paketshop. Pakete und Briefe kannst du hier abgeben und Sendungen abholen, die bei dir nicht zugestellt werden konnten.</p>
+          <ul class="post__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg>Pakete abgeben und abholen</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>Briefe abgeben</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Danach noch schnell was einkaufen, der Kiosk hat länger offen</li>
+          </ul>
+          <div class="ptimes">
+            <h3>Öffnungszeiten Post</h3>
+            <table>
+              <tbody>
+                <tr><th scope="row">Montag bis Freitag</th><td>8:00 – 20:00</td></tr>
+                <tr><th scope="row">Samstag</th><td>9:00 – 20:00</td></tr>
+                <tr><th scope="row">Sonntag und Feiertage</th><td>geschlossen</td></tr>
+              </tbody>
+            </table>
+            <p>Für Post und Pakete gelten diese kürzeren Zeiten.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -108,14 +156,14 @@
     <!-- Der Laden -->
     <section class="shop" id="laden">
       <div class="wrap">
-        <div class="head">
-          <h2 class="h2">Der Laden</h2>
-          <p class="lead">Mitten in Bilk, von früh bis spät.</p>
+        <div class="head reveal">
+          <h2 class="h2 serif">Der Laden</h2>
+          <p class="lead">Schwarze Decke mit Waben-Licht, Holzkisten voller Flaschen und ein langer Tresen, an dem du auch deine Pakete loswirst.</p>
         </div>
         <div class="gallery">
-          <figure class="g g--big"><img src="https://images.unsplash.com/photo-1629653403057-68f915377196?auto=format&fit=crop&w=1400&h=1000&q=70" alt="Kiosk am Abend (Platzhalterfoto)" width="1400" height="1000" loading="lazy"><figcaption>Suitbertusstraße 2</figcaption></figure>
-          <figure class="g"><img src="https://images.unsplash.com/photo-1674176508097-463b009c6004?auto=format&fit=crop&w=800&h=800&q=70" alt="Kalte Getränke (Platzhalterfoto)" width="800" height="800" loading="lazy"><figcaption>Kalt und griffbereit</figcaption></figure>
-          <figure class="g"><img src="https://images.unsplash.com/photo-1735599302895-b9dc6db92c1f?auto=format&fit=crop&w=800&h=800&q=70" alt="Kiosk am Abend (Platzhalterfoto)" width="800" height="800" loading="lazy"><figcaption>Auch sonntags offen</figcaption></figure>
+          <figure class="g g--big reveal"><picture><source srcset="assets/photos/innen.webp" type="image/webp"><img src="assets/photos/innen.jpg" alt="Verkaufsraum mit Waben-Lichtern an der schwarzen Decke, Kühlschränken mit Aufschrift Erbil Kiosk und Kassentresen" width="1600" height="1163" loading="lazy"></picture><figcaption>Der Verkaufsraum</figcaption></figure>
+          <figure class="g g--tall reveal"><picture><source srcset="assets/photos/kuehlschraenke.webp" type="image/webp"><img src="assets/photos/kuehlschraenke.jpg" alt="Zwei Kühlschränke mit Bier und Spirituosen, darüber Holzkisten mit Wein und Sekt" width="900" height="1222" loading="lazy"></picture><figcaption>Bier, Wein und Spirituosen</figcaption></figure>
+          <figure class="g g--tall reveal"><picture><source srcset="assets/photos/laden-seite.webp" type="image/webp"><img src="assets/photos/laden-seite.jpg" alt="Schaufenster und Eingang des Erbil Kiosk am Abend mit Neon-Schild Open" width="1400" height="1005" loading="lazy"></picture><figcaption>Eingang an der Suitbertusstraße</figcaption></figure>
         </div>
       </div>
     </section>
@@ -123,11 +171,11 @@
     <!-- Standort -->
     <section class="where" id="standort">
       <div class="wrap where__in">
-        <div>
-          <h2 class="h2">So findest du uns</h2>
+        <div class="reveal">
+          <h2 class="h2 serif">Zeiten &amp; Anfahrt</h2>
           <p class="lead">Suitbertusstraße 2, 40223 Düsseldorf, im Stadtteil Bilk.</p>
           <div class="hours" id="zeiten">
-            <h3>Öffnungszeiten</h3>
+            <h3>Öffnungszeiten Kiosk</h3>
             <table>
               <tbody>
                 <tr data-day="1"><th scope="row">Montag</th><td>7:30 – 22:00</td></tr>
@@ -139,10 +187,12 @@
                 <tr data-day="0"><th scope="row">Sonntag</th><td>9:00 – 22:00</td></tr>
               </tbody>
             </table>
+            <p class="hours__note">An Feiertagen wie sonntags: 9 bis 22 Uhr.</p>
           </div>
+          <p class="rating"><b>4,8</b><span><strong>von 5 Sternen</strong><br>30 Bewertungen bei Google</span></p>
           <a class="btn btn--dark" href="https://maps.google.com/maps?cid=1806438506804261972" target="_blank" rel="noopener">Route planen</a>
         </div>
-        <div class="map" aria-label="Karte">
+        <div class="map reveal" aria-label="Karte">
           <div class="map__consent">
             <p>Die Karte wird erst nach deinem Klick geladen. Dabei werden Daten (u. a. deine IP-Adresse) an Google übertragen, auch in die USA. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
             <div class="map__btns">
@@ -156,13 +206,14 @@
 
     <!-- Fragen -->
     <section class="faq" id="fragen">
-      <div class="wrap faq__in">
-        <h2 class="h2">Häufige Fragen</h2>
-        <details><summary>Wann hat der Kiosk geöffnet?</summary><p>Montag bis Donnerstag 7:30 bis 22 Uhr, Freitag 7:30 bis 23 Uhr, Samstag 9 bis 23 Uhr, Sonntag 9 bis 22 Uhr.</p></details>
-        <details><summary>Ist sonntags offen?</summary><p>Ja, sonntags von 9 bis 22 Uhr. Der Kiosk ist an allen sieben Tagen der Woche geöffnet.</p></details>
-        <details><summary>Wo genau finde ich euch?</summary><p>Suitbertusstraße 2, 40223 Düsseldorf, im Stadtteil Bilk. Über den Button „Route planen“ startet die Navigation direkt in Google Maps.</p></details>
+      <div class="wrap">
+        <h2 class="h2 serif">Häufige Fragen</h2>
+        <details><summary>Wann hat der Kiosk geöffnet?</summary><p>Montag bis Donnerstag 7:30 bis 22 Uhr, Freitag 7:30 bis 23 Uhr, Samstag 9 bis 23 Uhr, Sonntag und an Feiertagen 9 bis 22 Uhr.</p></details>
+        <details><summary>Habt ihr auch an Feiertagen offen?</summary><p>Ja, an Sonn- und Feiertagen ist der Kiosk von 9 bis 22 Uhr geöffnet. Die Post hat an diesen Tagen allerdings geschlossen.</p></details>
+        <details><summary>Kann ich bei euch Pakete abgeben oder abholen?</summary><p>Ja, im Laden gibt es eine Filiale der Deutschen Post mit DHL Paketshop. Montag bis Freitag von 8 bis 20 Uhr, Samstag von 9 bis 20 Uhr.</p></details>
+        <details><summary>Kann ich mit Karte zahlen?</summary><p>Ja. Neben Bargeld nimmt der Kiosk girocard, Visa, V PAY, Mastercard, Apple Pay und Google Pay.</p></details>
+        <details><summary>Wo genau finde ich euch?</summary><p>Suitbertusstraße 2, 40223 Düsseldorf, im Stadtteil Bilk. Der Laden liegt an der Ecke, abends erkennst du ihn am Leuchtschild mit der gelben Sonne. Über „Route planen“ startet die Navigation in Google Maps.</p></details>
         <details><summary>Ist der Eingang barrierefrei?</summary><p>Laut Google-Profil ja, der Eingang ist rollstuhlgeeignet.</p></details>
-        <details><summary>Habt ihr immer alles da?</summary><p>Das Angebot wechselt. Wenn du etwas Bestimmtes suchst, frag einfach im Laden nach.</p></details>
       </div>
     </section>
   </main>
@@ -170,19 +221,23 @@
   <footer class="foot">
     <div class="wrap foot__in">
       <div>
-        <a class="brand brand--foot" href="#start"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Erbil Kiosk</span></a>
+        <a class="foot__logo" href="#start"><img src="assets/logo.svg" alt="Erbil Kiosk" width="267" height="52"></a>
         <p>Suitbertusstraße 2<br>40223 Düsseldorf</p>
       </div>
       <div>
-        <p class="foot__h">Öffnungszeiten</p>
-        <p>Mo–Do 7:30–22 Uhr<br>Fr 7:30–23 Uhr<br>Sa 9–23 Uhr<br>So 9–22 Uhr</p>
+        <p class="foot__h">Kiosk</p>
+        <p>Mo–Do 7:30–22 Uhr<br>Fr 7:30–23 Uhr<br>Sa 9–23 Uhr<br>So und Feiertage 9–22 Uhr</p>
+      </div>
+      <div>
+        <p class="foot__h">Post &amp; DHL</p>
+        <p>Mo–Fr 8–20 Uhr<br>Sa 9–20 Uhr<br>So und Feiertage geschlossen</p>
       </div>
       <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
     </div>
     <!-- PROBE-HINWEIS: entfernen, sobald der Kunde die Seite übernimmt -->
-    <p class="foot__note wrap">Entwurf von Nexuzo, Düsseldorf. Alle Angaben ohne Gewähr, bis der Inhaber sie bestätigt hat. Platzhalterfotos: Unsplash.</p>
+    <p class="foot__note wrap">Entwurf von Nexuzo, Düsseldorf. Alle Angaben ohne Gewähr, bis der Inhaber sie bestätigt hat.</p>
   </footer>
 
-  <script src="script.js?v=41"></script>
+  <script src="script.js?v=50"></script>
 </body>
 </html>

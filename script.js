@@ -26,6 +26,17 @@
   }
   status(); setInterval(status, 60000);
 
+  /* Sanftes Einblenden beim Scrollen */
+  var items = $$('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
   /* Karte erst nach Klick (Zwei-Klick-Lösung, DSGVO) */
   var mapBtn = $('[data-load-map]');
   if (mapBtn) {
