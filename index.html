@@ -5,34 +5,120 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Erbil Kiosk – Kiosk, Post und DHL Paketshop in Düsseldorf-Bilk</title>
   <meta name="description" content="Erbil Kiosk an der Suitbertusstraße 2 in Düsseldorf-Bilk: Getränke, Süßes, Snacks, Handyzubehör, Post und DHL Paketshop. Jeden Tag geöffnet, auch an Feiertagen. Fr und Sa bis 23 Uhr.">
+  <link rel="canonical" href="https://erbil-kiosk.de/">
   <meta name="theme-color" content="#0d0d0e">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="Erbil Kiosk – Düsseldorf-Bilk">
   <meta property="og:description" content="Kiosk mit Post und DHL Paketshop an der Suitbertusstraße 2. Jeden Tag geöffnet.">
-  <meta property="og:image" content="assets/photos/laden-ecke.jpg">
+  <meta property="og:site_name" content="Erbil Kiosk">
+  <meta property="og:url" content="https://erbil-kiosk.de/">
+  <meta property="og:image" content="https://erbil-kiosk.de/assets/photos/laden-ecke.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/photos/laden-ecke.webp" type="image/webp">
-  <link rel="stylesheet" href="style.css?v=50">
+  <link rel="stylesheet" href="style.css?v=51">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ConvenienceStore",
-    "name": "Erbil Kiosk",
-    "image": "assets/photos/laden-ecke.jpg",
-    "logo": "assets/logo.svg",
-    "address": { "@type": "PostalAddress", "streetAddress": "Suitbertusstraße 2", "postalCode": "40223", "addressLocality": "Düsseldorf", "addressCountry": "DE" },
-    "geo": { "@type": "GeoCoordinates", "latitude": 51.2066827, "longitude": 6.7650778 },
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "30" },
-    "paymentAccepted": "Bargeld, girocard, Visa, V PAY, Mastercard, Apple Pay, Google Pay",
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "07:30", "closes": "22:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:30", "closes": "23:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "23:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","PublicHolidays"], "opens": "09:00", "closes": "22:00" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ConvenienceStore",
+      "@id": "https://erbil-kiosk.de/#kiosk",
+      "name": "Erbil Kiosk",
+      "url": "https://erbil-kiosk.de/",
+      "description": "Kiosk mit Filiale der Deutschen Post und DHL Paketshop in Düsseldorf-Bilk. Täglich geöffnet, auch sonntags und an Feiertagen.",
+      "image": [
+        "https://erbil-kiosk.de/assets/photos/laden-ecke.jpg",
+        "https://erbil-kiosk.de/assets/photos/innen.jpg",
+        "https://erbil-kiosk.de/assets/photos/dhl.jpg"
+      ],
+      "logo": "https://erbil-kiosk.de/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Suitbertusstraße 2",
+        "postalCode": "40223",
+        "addressLocality": "Düsseldorf",
+        "addressRegion": "NRW",
+        "addressCountry": "DE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 51.2066827,
+        "longitude": 6.7650778
+      },
+      "hasMap": "https://maps.google.com/maps?cid=1806438506804261972",
+      "sameAs": [
+        "https://maps.google.com/maps?cid=1806438506804261972"
+      ],
+      "areaServed": {
+        "@type": "Place",
+        "name": "Düsseldorf-Bilk"
+      },
+      "paymentAccepted": "Bargeld, girocard, Visa, V PAY, Mastercard, Apple Pay, Google Pay",
+      "currenciesAccepted": "EUR",
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "DHL Paketshop",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Deutsche Post",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Rollstuhlgerechter Eingang",
+          "value": true
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "07:30",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "07:30",
+          "closes": "23:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "23:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "22:00"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://erbil-kiosk.de/#website",
+      "url": "https://erbil-kiosk.de/",
+      "name": "Erbil Kiosk",
+      "inLanguage": "de-DE",
+      "publisher": {
+        "@id": "https://erbil-kiosk.de/#kiosk"
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -45,9 +131,9 @@
       </a>
       <nav class="nav" aria-label="Hauptmenü">
         <a href="#sortiment">Sortiment</a>
-        <a href="#post">Post &amp; DHL</a>
-        <a href="#laden">Der Laden</a>
-        <a href="#standort">Öffnungszeiten</a>
+        <a href="/post-dhl-bilk/">Post &amp; DHL</a>
+        <a href="/oeffnungszeiten/">Öffnungszeiten</a>
+        <a href="/ratgeber/">Ratgeber</a>
         <a href="#fragen">Fragen</a>
       </nav>
       <a class="btn btn--sun top__cta" href="https://maps.google.com/maps?cid=1806438506804261972" target="_blank" rel="noopener">Route</a>
@@ -149,6 +235,7 @@
             </table>
             <p>Für Post und Pakete gelten diese kürzeren Zeiten.</p>
           </div>
+          <p class="post__more"><a class="btn btn--dark" href="/post-dhl-bilk/">Alles zu Post &amp; DHL</a><a class="btn btn--line" href="/ratgeber/">Ratgeber: Abholen, Retoure, Einschreiben</a></p>
         </div>
       </div>
     </section>
@@ -187,7 +274,7 @@
                 <tr data-day="0"><th scope="row">Sonntag</th><td>9:00 – 22:00</td></tr>
               </tbody>
             </table>
-            <p class="hours__note">An Feiertagen wie sonntags: 9 bis 22 Uhr.</p>
+            <p class="hours__note">An Feiertagen wie sonntags: 9 bis 22 Uhr. <a href="/oeffnungszeiten/">Zeiten für Weihnachten und Silvester</a></p>
           </div>
           <p class="rating"><b>4,8</b><span><strong>von 5 Sternen</strong><br>30 Bewertungen bei Google</span></p>
           <a class="btn btn--dark" href="https://maps.google.com/maps?cid=1806438506804261972" target="_blank" rel="noopener">Route planen</a>
@@ -211,9 +298,26 @@
         <details><summary>Wann hat der Kiosk geöffnet?</summary><p>Montag bis Donnerstag 7:30 bis 22 Uhr, Freitag 7:30 bis 23 Uhr, Samstag 9 bis 23 Uhr, Sonntag und an Feiertagen 9 bis 22 Uhr.</p></details>
         <details><summary>Habt ihr auch an Feiertagen offen?</summary><p>Ja, an Sonn- und Feiertagen ist der Kiosk von 9 bis 22 Uhr geöffnet. Die Post hat an diesen Tagen allerdings geschlossen.</p></details>
         <details><summary>Kann ich bei euch Pakete abgeben oder abholen?</summary><p>Ja, im Laden gibt es eine Filiale der Deutschen Post mit DHL Paketshop. Montag bis Freitag von 8 bis 20 Uhr, Samstag von 9 bis 20 Uhr.</p></details>
+        <details><summary>Kann ich ohne Drucker ein Paket oder eine Retoure abgeben?</summary><p>Ja, wenn du einen QR-Code hast: von der Mobilen Paketmarke aus der Post &amp; DHL App oder vom Händler für die Retoure. Das Label wird an der Theke gedruckt. Mehr dazu im Ratgeber <a href="/ratgeber/paket-verschicken-ohne-drucker/">Paket verschicken ohne Drucker</a> und <a href="/ratgeber/dhl-retoure-ohne-drucker/">DHL-Retoure ohne Drucker</a>.</p></details>
         <details><summary>Kann ich mit Karte zahlen?</summary><p>Ja. Neben Bargeld nimmt der Kiosk girocard, Visa, V PAY, Mastercard, Apple Pay und Google Pay.</p></details>
         <details><summary>Wo genau finde ich euch?</summary><p>Suitbertusstraße 2, 40223 Düsseldorf, im Stadtteil Bilk. Der Laden liegt an der Ecke, abends erkennst du ihn am Leuchtschild mit der gelben Sonne. Über „Route planen“ startet die Navigation in Google Maps.</p></details>
         <details><summary>Ist der Eingang barrierefrei?</summary><p>Laut Google-Profil ja, der Eingang ist rollstuhlgeeignet.</p></details>
+      </div>
+    </section>
+    <!-- Ratgeber -->
+    <section class="home-guides" id="ratgeber">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2 class="h2 serif">Ratgeber Post &amp; Paket</h2>
+          <p class="lead">Kurze Antworten auf häufige Fragen rund um Pakete, Retouren und Briefe.</p>
+        </div>
+        <ul class="guides">
+          <li><a class="guide" href="/ratgeber/paket-abholen-vollmacht/"><span class="guide__t">Paket abholen: Was du mitbringen musst</span><span class="guide__d">Ausweis, Benachrichtigung und wann du eine Vollmacht brauchst.</span><span class="guide__more">Weiterlesen</span></a></li>
+          <li><a class="guide" href="/ratgeber/dhl-retoure-ohne-drucker/"><span class="guide__t">DHL-Retoure ohne Drucker abgeben</span><span class="guide__d">Mit dem QR-Code vom Händler wird das Label im Paketshop gedruckt.</span><span class="guide__more">Weiterlesen</span></a></li>
+          <li><a class="guide" href="/ratgeber/paket-verschicken-ohne-drucker/"><span class="guide__t">Paket verschicken ohne Drucker</span><span class="guide__d">Paketmarke am Handy kaufen, QR-Code an der Theke zeigen.</span><span class="guide__more">Weiterlesen</span></a></li>
+          <li><a class="guide" href="/ratgeber/einschreiben-arten/"><span class="guide__t">Einschreiben: Welche Arten gibt es?</span><span class="guide__d">Einwurf, Übergabe, Rückschein und Wert im Überblick.</span><span class="guide__more">Weiterlesen</span></a></li>
+          <li><a class="guide" href="/ratgeber/mobile-briefmarke/"><span class="guide__t">Keine Briefmarke im Haus?</span><span class="guide__d">Mit der Mobilen Briefmarke frankierst du auch abends und sonntags.</span><span class="guide__more">Weiterlesen</span></a></li>
+        </ul>
       </div>
     </section>
   </main>
@@ -232,12 +336,11 @@
         <p class="foot__h">Post &amp; DHL</p>
         <p>Mo–Fr 8–20 Uhr<br>Sa 9–20 Uhr<br>So und Feiertage geschlossen</p>
       </div>
-      <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+      <nav aria-label="Weitere Seiten"><a href="/post-dhl-bilk/">Post &amp; DHL in Bilk</a><a href="/oeffnungszeiten/">Öffnungszeiten</a><a href="/ratgeber/">Ratgeber</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
     </div>
-    <!-- PROBE-HINWEIS: entfernen, sobald der Kunde die Seite übernimmt -->
-    <p class="foot__note wrap">Entwurf von Nexuzo, Düsseldorf. Alle Angaben ohne Gewähr, bis der Inhaber sie bestätigt hat.</p>
+    <p class="foot__note wrap">Website von <a href="https://nexuzo.de" rel="noopener">Nexuzo</a></p>
   </footer>
 
-  <script src="script.js?v=50"></script>
+  <script src="script.js?v=51"></script>
 </body>
 </html>

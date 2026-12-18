@@ -42,8 +42,17 @@ Echte Fotos vom Laden (von Mateo am 07.12.2026 geschickt) in `assets/photos/`, j
 - Sortiment kurz mit dem Inhaber gegenprüfen (HTML-Kommentar „SORTIMENT PRÜFEN“)
 - Klären: Kopier-/Druckservice? SodaStream-Zylindertausch? (beides auf Fotos zu sehen, aber nicht eindeutig)
 - Fotorechte: bestätigen, dass die Fotos verwendet werden dürfen
-- Impressum und Datenschutz: Platzhalter (gelb markiert) ausfüllen, rechtlich prüfen lassen
-- Footer-Hinweis entfernen, sobald der Kunde die Seite übernimmt (HTML-Kommentar „PROBE-HINWEIS“)
+- Impressum: Anschrift ergänzen; wenn der Inhaber übernimmt, Impressum auf ihn umstellen
+
+## Domain und SEO (Stand 18.12.2026)
+
+- Live unter https://erbil-kiosk.de (STRATO, Bestellung auf Mateo; DNS: A 185.199.108.153, AAAA 2606:50c0:8000::153, CNAME www → chjungdus.github.io)
+- Entwurfs-Hinweis im Footer entfernt, stattdessen „Website von Nexuzo“
+- Unterseiten: /post-dhl-bilk/, /oeffnungszeiten/ (mit Weihnachten/Silvester), /ratgeber/ + 5 Artikel. Erzeugt mit einem Python-Generator außerhalb des Repos; Änderungen direkt im HTML gehen auch
+- sitemap.xml, robots.txt, 404.html, Canonical, OG, JSON-LD (ConvenienceStore + WebSite, Breadcrumbs, Article). Keine aggregateRating im JSON-LD (Google wertet eigene Bewertungen nicht)
+- Ratgeber-Fakten nur aus dhl.de / deutschepost.de, keine Preise genannt. Quellen stehen unter jedem Artikel
+- SEO-Plan: Claude-Doc „SEO-Plan Erbil Kiosk“
+- Impressum/Datenschutz: Anbieter ist Mateo (Nexuzo). OFFEN: ladungsfähige Anschrift fehlt noch. Nicht die Kiosk-Adresse als Mateos Anschrift eintragen
 
 ## Veröffentlichen (Nexuzo-Workflow)
 
